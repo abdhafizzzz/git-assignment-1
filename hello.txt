@@ -1,2 +1,3 @@
 Hello Git World!
+Line from branch two
 Line from branch one
